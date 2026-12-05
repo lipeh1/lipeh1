@@ -12,6 +12,6 @@ I build AI agents that use tools and resume across turns, along with the web app
 
 ## Open source · 开源贡献
 
-- [DeepTutor #2581](https://github.com/HKUDS/DeepTutor/pull/2581) · Fixed GitHub sync reporting success when no supported files were imported. / 修复 GitHub 同步未导入任何受支持文件却报成功的问题。
+- [DeepTutor #2800](https://github.com/HKUDS/DeepTutor/pull/2800) · Preserved empty DeepSeek reasoning fields when resuming quiz tool calls. / 修复 DeepSeek 测验工具调用续接时丢失空推理字段的问题。
 - [RocketMQ-Rust #12705](https://github.com/mxsm/rocketmq-rust/pull/12705) · Cached cluster capabilities to avoid repeat requests during dashboard navigation. / 缓存集群能力信息，避免切换页面时重复查询。
-- [phi #487](https://github.com/pulseaiclub/phi/pull/487) · Fixed HTTP server URL display in `mcp list`. / 修复 `mcp list` 中 HTTP 服务地址的显示。
+- [LanceDB #5421](https://github.com/lancedb/lancedb/pull/5421) · Added on-demand full-text search dictionary installation with SHA-256 verification and offline reuse. / 为全文检索词典增加按需安装、SHA-256 校验与离线复用。
