@@ -1,6 +1,6 @@
 # AI Agent 全栈开发
 
-偏后端，做从 **PC / H5** 到 **Agent Runtime** 的完整链路：对话与任务进度实时反馈，工具结果回到原调用，任务中断后能从已有进度继续。
+做从 **前端** 到 **Agent Runtime** 的完整链路：对话与任务进度实时反馈，工具结果回到原调用，任务中断后能从已有进度继续。
 
 ## 前端｜用户交互
 
@@ -28,4 +28,3 @@
 
 </details>
 
-[按 Stars 浏览公开仓库](https://github.com/lipeh1?tab=repositories&q=&type=&language=&sort=stargazers)
