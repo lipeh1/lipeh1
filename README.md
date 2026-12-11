@@ -23,7 +23,9 @@
 
 - **交互**：React / Next.js 做应用，Streamlit / Gradio 做原型；单向流式用 SSE，语音等双向通信考虑 WebSocket；跨框架事件对接可看 AG-UI。
 - **服务**：FastAPI / Node.js 可做流式网关；需要跨请求恢复时，把会话与执行状态交给独立存储。
-- **编排**：显式状态图和长流程可看 LangGraph；工具型 Agent 可看 OpenAI Agents SDK；多角色原型可看 CrewAI；TypeScript 优先可看 Mastra。按场景选 ReAct、分步推理或反思；跨 Agent 通信考虑 A2A，知识检索按需选向量库与 RAG。
+- **编排**：显式状态图和长流程可看 LangGraph；工具型 Agent 可看 OpenAI Agents SDK；多角色原型可看 CrewAI；TypeScript 优先可看 Mastra。按场景选 ReAct、分步推理（CoT）、树式探索（ToT）或反思；跨 Agent 通信考虑 A2A，知识检索按需选向量库与 RAG。
 - **工程化**：OpenTelemetry / Langfuse 追踪执行，自动评测结合人工校验或 LLM-as-Judge；关注正确性、延迟和成本。
 
 </details>
+
+[按 Stars 浏览公开仓库](https://github.com/lipeh1?tab=repositories&q=&type=&language=&sort=stargazers)
